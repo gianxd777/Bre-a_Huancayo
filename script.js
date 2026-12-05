@@ -1,5 +1,5 @@
 /* ================= CONFIG ================= */
-const WA = "51902190663";
+const WA = "51902715491";
 
 const PLANES = [
   { p: "49.90", gb: "120 GB", f: ["120 GB alta velocidad", "WhatsApp, Messenger, Instagram y Facebook ilimitados"] },
